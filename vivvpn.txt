@@ -1,0 +1,1 @@
+hysteria2://dbdf7dd2-54c1-49c3-ae9b-11947d48299e@109.196.99.128:47980/?sni=radical-msk-capacity-8.radical.invalid&alpn=h3&fp=chrome#VivVpn-Франция
