@@ -1,1 +1,1 @@
-vless://dbdf7dd2-54c1-49c3-ae9b-11947d48299e@109.196.99.128:47980?encryption=none&security=tls&sni=radical-msk-capacity-8.radical.invalid&type=ws&path=%2F&host=radical-msk-capacity-8.radical.invalid&fp=chrome&alpn=h3#VivVpn-Франция
+hysteria2://dbdf7dd2-54c1-49c3-ae9b-11947d48299e@109.196.99.128:47980/?sni=radical-msk-capacity-8.radical.invalid&alpn=h3&fp=chrome&pinSHA256=c32b81f28d60da11b8a7721ae7bdd97bd3b72b5dca5af6dbf1bcf2a31d43c233#🇫🇷 Франция
